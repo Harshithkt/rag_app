@@ -1,0 +1,161 @@
+COVARIANCE AND CORRELATION NOTES
+
+1. COVARIANCE
+
+Definition:
+Covariance is a statistical measure that shows how two variables change together. It indicates whether an increase in one variable corresponds to an increase or decrease in another.
+
+Formula (Population):
+Cov(X,Y) = Sum[(Xi - Mean(X)) * (Yi - Mean(Y))] / N
+
+Formula (Sample):
+Cov(X,Y) = Sum[(Xi - X_bar) * (Yi - Y_bar)] / (n - 1)
+
+Where:
+Xi, Yi = Individual observations
+X_bar, Y_bar = Sample means
+N = Population size
+n = Sample size
+
+Interpretation:
+- Positive Covariance (> 0): Both variables increase or decrease together.
+- Negative Covariance (< 0): One variable increases while the other decreases.
+- Zero Covariance (= 0): No linear relationship exists.
+
+Advantages:
+- Shows the direction of the relationship.
+- Useful in finance and portfolio analysis.
+- Used to calculate correlation.
+
+Limitations:
+- Depends on the units of measurement.
+- Difficult to compare different datasets.
+- Does not indicate the strength of the relationship.
+
+Example:
+Study Hours increase, Marks increase.
+Covariance is positive.
+
+--------------------------------------------------
+
+2. CORRELATION
+
+Definition:
+Correlation measures both the strength and direction of the linear relationship between two variables.
+
+Formula:
+Correlation = Cov(X,Y) / (StdDev(X) * StdDev(Y))
+
+Where:
+Cov(X,Y) = Covariance
+StdDev(X) = Standard deviation of X
+StdDev(Y) = Standard deviation of Y
+
+Range:
++1 = Perfect Positive Correlation
+0 = No Linear Correlation
+-1 = Perfect Negative Correlation
+
+Interpretation:
++1   : Perfect positive relationship
++0.8 : Strong positive relationship
++0.5 : Moderate positive relationship
+0    : No linear relationship
+-0.5 : Moderate negative relationship
+-0.8 : Strong negative relationship
+-1   : Perfect negative relationship
+
+Advantages:
+- Easy to understand.
+- Independent of measurement units.
+- Shows both strength and direction.
+- Widely used in Machine Learning and Statistics.
+
+Limitations:
+- Measures only linear relationships.
+- Correlation does not imply causation.
+- Sensitive to outliers.
+
+--------------------------------------------------
+
+COVARIANCE VS CORRELATION
+
+Covariance
+- Measures how two variables vary together.
+- Range: Negative Infinity to Positive Infinity.
+- Depends on units.
+- Shows only direction.
+- Difficult to compare.
+
+Correlation
+- Measures both strength and direction.
+- Range: -1 to +1.
+- Unitless.
+- Easy to compare.
+- Shows both strength and direction.
+
+--------------------------------------------------
+
+Example
+
+Study Hours    Marks
+2              45
+4              60
+6              75
+8              90
+
+Covariance is positive because both variables increase together.
+
+Correlation is close to +1 because the relationship is very strong.
+
+--------------------------------------------------
+
+Applications
+
+Covariance:
+- Portfolio risk analysis
+- Financial modeling
+- Data analysis
+
+Correlation:
+- Machine Learning
+- Feature selection
+- Healthcare
+- Economics
+- Weather forecasting
+- Market research
+
+--------------------------------------------------
+
+Key Points
+
+- Covariance tells whether variables move together.
+- Correlation tells how strongly variables are related.
+- Correlation is the normalized form of covariance.
+- Correlation always lies between -1 and +1.
+- Covariance has no fixed range.
+
+--------------------------------------------------
+
+Interview Questions
+
+1. What is covariance?
+A measure of how two variables change together.
+
+2. What does positive covariance mean?
+Both variables tend to increase or decrease together.
+
+3. Can covariance be greater than 1?
+Yes. It has no fixed range.
+
+4. What is the range of correlation?
+-1 to +1.
+
+5. What does correlation = 0 mean?
+No linear relationship exists.
+
+6. Does correlation imply causation?
+No.
+
+7. Which is better for comparing relationships?
+Correlation, because it is standardized and unitless.
